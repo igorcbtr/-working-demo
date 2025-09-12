@@ -3,7 +3,7 @@
 Clone the project
 
 ```bash
-  git clone https://dredsoftlabs-admin@bitbucket.org/dredsoftlabs/ecommerce.git
+  git clone https://github.com/igorcbtr/-working-demo.git
 ```
 
 Go to the project directory
